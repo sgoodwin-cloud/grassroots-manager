@@ -15,7 +15,7 @@ A stripped-back football manager for the phone, set in a fictional Sussex pyrami
 | --- | --- |
 | M1 – Engine and world generator | Built 11 Nov 2026, waiting for Stuart's review |
 | M1b – Player ratings and stats in the engine | Built 11 Nov 2026, waiting for Stuart's review |
-| v2 – Offline copy fix | On a test branch 26 Dec 2026, waiting for Stuart's go-ahead for `main`. M3 (branch `m3`, also numbered v2) must become v3 and keep the fix when merged |
+| v2 – Offline copy fix | Live 26 Dec 2026 (Stuart approved). M3 (branch `m3`, also numbered v2) must become v3 and keep the fix when merged |
 | M2 – One playable season (first release, v1) | Built 11 Nov 2026 and pushed to `main`; waiting for Stuart to switch on Pages and try it |
 | M3 – Live matches and tactics | Not started |
 | M4 – Multiple seasons | Not started |
