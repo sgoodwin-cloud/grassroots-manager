@@ -1,6 +1,6 @@
 # Grassroots Manager – DESIGN
 
-Last updated: 11 Nov 2026 (M2, v1)
+Last updated: 26 Dec 2026 (v2: offline copy fix)
 
 A stripped-back football manager for the phone, set in a fictional Sussex pyramid. Installed to the home screen from GitHub Pages and fully offline, like Stuart's other apps.
 
@@ -15,6 +15,7 @@ A stripped-back football manager for the phone, set in a fictional Sussex pyrami
 | --- | --- |
 | M1 – Engine and world generator | Built 11 Nov 2026, waiting for Stuart's review |
 | M1b – Player ratings and stats in the engine | Built 11 Nov 2026, waiting for Stuart's review |
+| v2 – Offline copy fix | On a test branch 26 Dec 2026, waiting for Stuart's go-ahead for `main`. M3 (branch `m3`, also numbered v2) must become v3 and keep the fix when merged |
 | M2 – One playable season (first release, v1) | Built 11 Nov 2026 and pushed to `main`; waiting for Stuart to switch on Pages and try it |
 | M3 – Live matches and tactics | Not started |
 | M4 – Multiple seasons | Not started |
@@ -156,6 +157,7 @@ Follow the playbook. In short:
 
 | Date | Decision |
 | --- | --- |
+| 26 Dec 2026 | v2: An update deletes only this app's own old offline copies. All Stuart's apps share one web address and so one cache store, and the old code cleared the other apps' copies too |
 | 10 Nov 2026 | Adult football; 12-club divisions; text-only matches with Watch or Skip; 1–20 attributes with colour bands; no fail state; one club per save; three save slots |
 | 11 Nov 2026 | Named Grassroots Manager; four divisions; Brighton & Hove neighbourhoods in the place list; never match a real club; start in the bottom division, with a create-your-own-club option |
 | 11 Nov 2026 | M1: four position groups (GK, DEF, MID, ATT) rather than left/right/centre roles |

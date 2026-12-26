@@ -1,7 +1,7 @@
 // Grassroots Manager: the screens. All game rules live in game.js and the
 // engine files; this file only draws things and reacts to taps.
 // Bump APP_VERSION together with VERSION in sw.js on every release.
-const APP_VERSION = '1';
+const APP_VERSION = '2';
 
 import {
   newGame, openGame, userClub, userDivision, userLineup, setFormation, autoPick, selectPlayer,

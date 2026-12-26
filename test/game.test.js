@@ -176,3 +176,8 @@ test('every file the app imports is in the service worker cache list', () => {
   // Everything in the cache list exists.
   for (const match of sw.matchAll(/'\.\/([^']+)'/g)) readFileSync(`${root}${match[1]}`);
 });
+
+test('an update never deletes another app\'s offline copy', () => {
+  const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
+  assert.match(sw, /k\.startsWith\('grassroots-manager-v'\) && k !== VERSION/);
+});

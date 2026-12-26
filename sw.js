@@ -1,6 +1,6 @@
 // Bump VERSION whenever the app changes, together with APP_VERSION in js/app.js: the number after
 // 'grassroots-manager-v' must equal APP_VERSION, or installs fail on purpose (see install below).
-const VERSION = 'grassroots-manager-v1';
+const VERSION = 'grassroots-manager-v2';
 // Every file the app needs offline. Add any new file here (test/game.test.js checks the js files).
 const CORE = [
   './',
@@ -54,9 +54,10 @@ self.addEventListener('install', e => {
   })());
 });
 
+// Delete only our own old copies: Stuart's other apps share this web address and its cache store.
 self.addEventListener('activate', e => {
   e.waitUntil(
-    caches.keys().then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k))))
+    caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('grassroots-manager-v') && k !== VERSION).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
